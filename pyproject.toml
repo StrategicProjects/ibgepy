@@ -46,7 +46,7 @@ docs = [
 Homepage = "https://github.com/StrategicProjects/ibgepy"
 Repository = "https://github.com/StrategicProjects/ibgepy"
 Issues = "https://github.com/StrategicProjects/ibgepy/issues"
-"R package (ibger)" = "https://github.com/StrategicProjects/ibger"
+"R package (ibger)" = "https://github.com/ropensci/ibger"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/ibgepy"]

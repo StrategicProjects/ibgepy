@@ -46,7 +46,7 @@
     },
     {
       "relation": "isDerivedFrom",
-      "identifier": "https://github.com/StrategicProjects/ibger",
+      "identifier": "https://github.com/ropensci/ibger",
       "resource_type": "software"
     }
   ]

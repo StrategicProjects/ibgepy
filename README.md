@@ -15,7 +15,7 @@ surveys and censuses conducted by IBGE — every fetch returns a
 `pandas.DataFrame`.
 
 This is the Python port of the R package
-[`ibger`](https://github.com/StrategicProjects/ibger); the public function
+[`ibger`](https://docs.ropensci.org/ibger/), peer-reviewed by rOpenSci; the public function
 names mirror the R API so knowledge transfers directly between the two.
 
 ## Installation
