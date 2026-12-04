@@ -15,6 +15,7 @@ authors = [
     { name = "Diogo Bezerra", email = "diogo.bezerra@ufpe.br" },
     { name = "Marcos Wasiliew", email = "marcos.wasiliew@gmail.com" },
     { name = "Carlos Amorim", email = "carlos.agaf@ufpe.br" },
+    { name = "Hortênsia Nunes Braz de Oliveira", email = "hortensia.nunes@condepefidem.pe.gov.br" },
 ]
 keywords = ["IBGE", "SIDRA", "Brazil", "statistics", "open-data", "pandas"]
 classifiers = [
